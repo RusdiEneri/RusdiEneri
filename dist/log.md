@@ -5,7 +5,7 @@
 | Field | Value |
 |---|---|
 | **Timestamp** | `2026-12-10 12:40:43 WIB` |
-| **Iteration** | `Batch #1 of 5` |
+| **Iteration** | `Batch #2 of 5` |
 | **Run** | `#359` |
 | **Run ID** | `48481325203` |
 | **Branch** | `main` |
@@ -16,7 +16,7 @@
 
 ## 🛰️ Operational Event
 
-**Shield Generator** was **calibrated**.
+**Life Support** was **calibrated**.
 
 > Telemetry remains stable across monitored systems.
 
