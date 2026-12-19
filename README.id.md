@@ -9,7 +9,7 @@
 </p>
 
 <p>
-  <a href="https://www.mangrusdi.my.id/"><img src="https://img.shields.io/badge/Portofolio-mangrusdi.my.id-b38b6d?style=flat-square&logo=googlechrome&logoColor=white" alt="Portofolio Resmi" /></a>
+  <a href="https://mangrusdi.my.id/"><img src="https://img.shields.io/badge/Portofolio-mangrusdi.my.id-b38b6d?style=flat-square&logo=googlechrome&logoColor=white" alt="Portofolio Resmi" /></a>
   <a href="https://github.com/RusdiEneri"><img src="https://img.shields.io/badge/GitHub-@RusdiEneri-181818?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/rusdieneri"><img src="https://img.shields.io/badge/LinkedIn-rusdieneri-0077b5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:nuruddinrusydiilham@gmail.com"><img src="https://img.shields.io/badge/Email-nuruddinrusydiilham@gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -147,7 +147,7 @@ Di luar pengembangan aplikasi web, saya aktif menguji keamanan infrastruktur DNS
 
 Tertarik berkolaborasi untuk proyek perangkat lunak, konsultasi arsitektur sistem backend, keamanan jaringan, atau sekadar bertukar pikiran? Silakan hubungi saya melalui jalur resmi berikut:
 
-* **Situs Portofolio:** [www.mangrusdi.my.id](https://www.mangrusdi.my.id/)
+* **Situs Portofolio:** [www.mangrusdi.my.id](https://mangrusdi.my.id/)
 * **Email Utama:** [nuruddinrusydiilham@gmail.com](mailto:nuruddinrusydiilham@gmail.com)
 * **WhatsApp / Telepon:** [+62 812-3364-9676](https://wa.me/6281233649676)
 * **LinkedIn:** [linkedin.com/in/rusdieneri](https://www.linkedin.com/in/rusdieneri)
