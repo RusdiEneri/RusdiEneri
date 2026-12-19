@@ -9,7 +9,7 @@
 </p>
 
 <p>
-  <a href="https://www.mangrusdi.my.id/"><img src="https://img.shields.io/badge/Portfolio-mangrusdi.my.id-b38b6d?style=flat-square&logo=googlechrome&logoColor=white" alt="Official Portfolio" /></a>
+  <a href="https://mangrusdi.my.id/"><img src="https://img.shields.io/badge/Portfolio-mangrusdi.my.id-b38b6d?style=flat-square&logo=googlechrome&logoColor=white" alt="Official Portfolio" /></a>
   <a href="https://github.com/RusdiEneri"><img src="https://img.shields.io/badge/GitHub-@RusdiEneri-181818?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/rusdieneri"><img src="https://img.shields.io/badge/LinkedIn-rusdieneri-0077b5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:nuruddinrusydiilham@gmail.com"><img src="https://img.shields.io/badge/Email-nuruddinrusydiilham@gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -147,7 +147,7 @@ Beyond web application engineering, I actively audit local DNS security environm
 
 Interested in collaborating on software engineering projects, consulting on backend architecture, auditing network infrastructure, or just sharing technical ideas? Reach out directly via:
 
-* **Official Portfolio:** [www.mangrusdi.my.id](https://www.mangrusdi.my.id/)
+* **Official Portfolio:** [www.mangrusdi.my.id](https://mangrusdi.my.id/)
 * **Primary Email:** [nuruddinrusydiilham@gmail.com](mailto:nuruddinrusydiilham@gmail.com)
 * **WhatsApp / Phone:** [+62 812-3364-9676](https://wa.me/6281233649676)
 * **LinkedIn:** [linkedin.com/in/rusdieneri](https://www.linkedin.com/in/rusdieneri)
