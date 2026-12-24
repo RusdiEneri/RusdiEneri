@@ -5,7 +5,7 @@
 | Field | Value |
 |---|---|
 | **Timestamp** | `2026-12-25 03:34:02 WIB` |
-| **Iteration** | `Batch #1 of 5` |
+| **Iteration** | `Batch #2 of 5` |
 | **Run** | `#406` |
 | **Run ID** | `51662410327` |
 | **Branch** | `main` |
@@ -16,7 +16,7 @@
 
 ## 🛰️ Operational Event
 
-**Ion Thrusters** was **verified**.
+**Ion Thrusters** was **calibrated**.
 
 > All automated validation checks passed.
 
