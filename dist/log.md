@@ -5,7 +5,7 @@
 | Field | Value |
 |---|---|
 | **Timestamp** | `2026-12-28 06:07:23 WIB` |
-| **Iteration** | `Batch #4 of 5` |
+| **Iteration** | `Batch #5 of 5` |
 | **Run** | `#420` |
 | **Run ID** | `52185727959` |
 | **Branch** | `main` |
@@ -16,7 +16,7 @@
 
 ## 🛰️ Operational Event
 
-**Warp Drive** was **calibrated**.
+**Ion Thrusters** was **stabilized**.
 
 > Mission services remain synchronized.
 
